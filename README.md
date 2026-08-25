@@ -1,9 +1,12 @@
+
+
 # agent-based-modeling-in-electricity-market-using-DDPG-algorithm
 Agent-Based Modeling in Electricity Market Using Deep Deterministic Policy Gradient Algorithm
 
 ## Dependencies
 - Python 3.7
 - Pytorch 1.0.1
+- cvxopt
 
 ## Run
 * VRE algorithm in 3-bus system:
